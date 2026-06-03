@@ -18,3 +18,34 @@ function calculateRisk() {
     document.getElementById('positionSize').innerText =
         `Position Size: ${positionSize.toFixed(2)} units`;
 }
+
+function calculateRR() {
+
+    const entry = parseFloat(document.getElementById('entryPrice').value);
+    const stop = parseFloat(document.getElementById('stopLossPrice').value);
+    const target = parseFloat(document.getElementById('takeProfitPrice').value);
+
+    if (isNaN(entry) || isNaN(stop) || isNaN(target)) {
+        alert("Please fill in all fields.");
+        return;
+    }
+
+    const risk = Math.abs(entry - stop);
+    const reward = Math.abs(target - entry);
+
+    if (risk === 0) {
+    alert("Risk cannot be zero.");
+    return;
+    }
+
+    const rr = reward / risk;
+
+    document.getElementById('riskResult').innerText =
+        `Risk: ${risk.toFixed(2)}`;
+
+    document.getElementById('rewardResult').innerText =
+        `Reward: ${reward.toFixed(2)}`;
+
+    document.getElementById('rrResult').innerText =
+        `Risk/Reward Ratio: ${rr.toFixed(2)} : 1`;
+}
