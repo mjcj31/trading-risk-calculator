@@ -8,8 +8,19 @@
 </head>
 <body>
 
-<div class="container">
-    <h1>Trading Risk Calculator</h1>
+<nav>
+    <a href="#risk">Risk Calculator</a>
+    <a href="#rr">Risk Reward</a>
+</nav>
+
+<h1>Trading Toolkit</h1>
+    <p class="subtitle">
+        Free trading calculators for risk management and trade planning.
+    </p>
+
+<div class="container" id="risk">
+
+    <h2>Risk Calculator</h2>
 
     <label>Account Balance ($)</label>
     <input type="number" id="balance" placeholder="1000">
@@ -30,7 +41,7 @@
 
 <hr>
 
-<div class="container">
+<div class="container" id="rr">
     <h2>Risk-to-Reward Calculator</h2>
 
     <label>Entry Price</label>
@@ -50,6 +61,20 @@
         <p id="rrResult"></p>
     </div>
 </div>
+
+<footer>
+    <h3>About</h3>
+
+    <p>
+        Trading Toolkit provides free calculators designed to help
+        traders manage risk and evaluate trades more effectively.
+    </p>
+
+    <p>
+        These tools are for educational purposes only and do not
+        constitute financial advice.
+    </p>
+</footer>
 
 <script src="script.js"></script>
 </body>
