@@ -8,16 +8,23 @@
 </head>
 <body>
 
+<div class="page-container">
+
 <nav>
     <a href="#risk">Risk Calculator</a>
     <a href="#rr">Risk Reward</a>
+    <a href="#compound">Compound Growth</a>
 </nav>
 
-<h1>Trading Toolkit</h1>
-    <p class="subtitle">
-        Free trading calculators for risk management and trade planning.
+<section class="hero">
+    <h1>Trading Toolkit</h1>
+    <p>
+        Free trading calculators designed to help traders
+        manage risk, evaluate trades, and plan growth.
     </p>
+</section>
 
+<div class="calculator-grid">
 <div class="container" id="risk">
 
     <h2>Risk Calculator</h2>
@@ -62,6 +69,31 @@
     </div>
 </div>
 
+<div class="container" id="compound">
+
+    <h2>Compound Growth Calculator</h2>
+
+    <label>Starting Balance ($)</label>
+    <input type="number" id="startingBalance" placeholder="100">
+
+    <label>Monthly Growth (%)</label>
+    <input type="number" id="monthlyGrowth" placeholder="10">
+
+    <label>Months</label>
+    <input type="number" id="months" placeholder="24">
+
+    <button onclick="calculateCompoundGrowth()">
+        Calculate Growth
+    </button>
+
+    <div class="result">
+        <p id="finalBalance"></p>
+        <p id="totalProfit"></p>
+    </div>
+
+</div>
+</div>
+
 <footer>
     <h3>About</h3>
 
@@ -75,6 +107,7 @@
         constitute financial advice.
     </p>
 </footer>
+</div>
 
 <script src="script.js"></script>
 </body>

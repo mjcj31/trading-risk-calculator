@@ -2,18 +2,20 @@ body {
     background-color: #121212;
     color: white;
     font-family: Arial, sans-serif;
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    height: 100vh;
     margin: 0;
+    padding: 20px;
 }
 
 .container {
     background: #1e1e1e;
     padding: 30px;
     border-radius: 10px;
-    width: 320px;
+    width: 400px;
+    min-height: 420px;
+
+    box-shadow:
+        0 4px 8px rgba(0,0,0,0.3),
+        0 8px 16px rgba(0,0,0,0.2);
 }
 
 h1 {
@@ -82,4 +84,41 @@ nav a {
 
 nav a:hover {
     text-decoration: underline;
+}
+
+.page-container {
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.calculator-grid {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    flex-wrap: wrap;
+    max-width: 1000px;
+    margin: 0 auto;
+}
+
+.hero {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.hero h1 {
+    font-size: 3rem;
+    margin-bottom: 10px;
+}
+
+.hero p {
+    color: #cccccc;
+}
+
+.result {
+    margin-top: 20px;
+    font-weight: bold;
+}
+
+.result p {
+    margin: 8px 0;
 }

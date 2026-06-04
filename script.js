@@ -49,3 +49,46 @@ function calculateRR() {
     document.getElementById('rrResult').innerText =
         `Risk/Reward Ratio: ${rr.toFixed(2)} : 1`;
 }
+
+function calculateCompoundGrowth() {
+
+    const startingBalance =
+        parseFloat(
+            document.getElementById('startingBalance').value
+        );
+
+    const monthlyGrowth =
+        parseFloat(
+            document.getElementById('monthlyGrowth').value
+        );
+
+    const months =
+        parseInt(
+            document.getElementById('months').value
+        );
+
+    if (
+        isNaN(startingBalance) ||
+        isNaN(monthlyGrowth) ||
+        isNaN(months)
+    ) {
+        alert("Please fill in all fields.");
+        return;
+    }
+
+    const finalBalance =
+        startingBalance *
+        Math.pow(
+            1 + (monthlyGrowth / 100),
+            months
+        );
+
+    const profit =
+        finalBalance - startingBalance;
+
+    document.getElementById('finalBalance').innerText =
+        `Final Balance: $${finalBalance.toFixed(2)}`;
+
+    document.getElementById('totalProfit').innerText =
+        `Total Profit: $${profit.toFixed(2)}`;
+}
