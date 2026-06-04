@@ -10,7 +10,7 @@ body {
     background: #1e1e1e;
     padding: 30px;
     border-radius: 10px;
-    width: 400px;
+    width: 390px;
     min-height: 420px;
 
     box-shadow:
@@ -96,7 +96,7 @@ nav a:hover {
     justify-content: center;
     gap: 30px;
     flex-wrap: wrap;
-    max-width: 1000px;
+    max-width: 1200px;
     margin: 0 auto;
 }
 
@@ -116,6 +116,9 @@ nav a:hover {
 
 .result {
     margin-top: 20px;
+    padding: 10px;
+    border-radius: 5px;
+    background-color: #252525;
     font-weight: bold;
 }
 
